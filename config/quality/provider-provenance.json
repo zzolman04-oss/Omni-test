@@ -760,7 +760,8 @@
     "subq",
     "dothoosh",
     "llmtr",
-    "martllm"
+    "martllm",
+    "infomaniak"
   ],
   "factsByProvider": {
     "zylo-api": {
